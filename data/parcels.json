@@ -1,0 +1,48 @@
+
+{
+  "capacity": 15,
+  "parcels": [
+    {
+      "id": "P101",
+      "priority": 3,
+      "value": 500,
+      "weight": 5,
+      "destination": "A"
+    },
+    {
+      "id": "P102",
+      "priority": 5,
+      "value": 900,
+      "weight": 8,
+      "destination": "B"
+    },
+    {
+      "id": "P103",
+      "priority": 2,
+      "value": 300,
+      "weight": 3,
+      "destination": "C"
+    },
+    {
+      "id": "P104",
+      "priority": 4,
+      "value": 700,
+      "weight": 6,
+      "destination": "D"
+    },
+    {
+      "id": "P105",
+      "priority": 5,
+      "value": 600,
+      "weight": 4,
+      "destination": "C"
+    },
+    {
+      "id": "P106",
+      "priority": 1,
+      "value": 200,
+      "weight": 2,
+      "destination": "A"
+    }
+  ]
+}
