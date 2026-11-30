@@ -1,10 +1,13 @@
-# Mini-Courier Planner
+# [Mini-Courier Planner](https://mini-courier-planner.streamlit.app)
 
 ## Introduction
 
 Mini-Courier Planner is a Python-based project that helps plan parcel deliveries. It uses sorting, the 0/1 Knapsack algorithm, Dijkstra's algorithm, and the Nearest Neighbour approach to calculate an efficient delivery plan.
 
 The project supports JSON, CSV, and Excel input files. It also provides a web interface built using Streamlit.
+
+## Live Demo
+https://mini-courier-planner.streamlit.app
 
 ## Features
 
