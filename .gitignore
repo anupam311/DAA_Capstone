@@ -27,3 +27,6 @@ Thumbs.db
 # Generated processed data
 data/processed/*
 !data/processed/.gitkeep
+
+# Temporary files
+*.backup
