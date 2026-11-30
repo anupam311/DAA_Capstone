@@ -1,32 +1,21 @@
-﻿# Python
-__pycache__/
-*.py[cod]
-*.pyo
-
-# Virtual environments
+# Python environment
 .venv/
 venv/
-env/
+__pycache__/
+*.py[cod]
 
-# Testing and coverage
+# Test and tool caches
 .pytest_cache/
-.coverage
-htmlcov/
-
-# IDE and editor
-.vscode/
-.idea/
-
-# Operating system
-Thumbs.db
-.DS_Store
-
-# Logs
-*.log
+.mypy_cache/
 
 # Generated processed data
 data/processed/*
 !data/processed/.gitkeep
 
-# Temporary files
-*.backup
+# Environment variables
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db

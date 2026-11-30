@@ -1,26 +1,29 @@
 # Mini-Courier Planner
 
-A Python-based courier planning system developed as part of the Design and Analysis of Algorithms (DAA) capstone assignment.
+## Introduction
 
-The system prioritizes parcels, selects the most valuable combination within the courier's weight capacity, and calculates efficient delivery routes using graph algorithms.
+Mini-Courier Planner is a Python-based project that helps plan parcel deliveries. It uses sorting, the 0/1 Knapsack algorithm, Dijkstra's algorithm, and the Nearest Neighbour approach to calculate an efficient delivery plan.
+
+The project supports JSON, CSV, and Excel input files. It also provides a web interface built using Streamlit.
 
 ## Features
 
-- Parcel prioritization using Merge Sort and Quick Sort.
-- Optimal parcel selection using 0/1 Knapsack Dynamic Programming.
-- Shortest-path calculation using Dijkstra's Algorithm.
-- Delivery route planning using the Nearest Neighbor TSP heuristic.
-- Performance measurement and comparison of algorithms.
-- Support for JSON, CSV, and Excel (.xlsx) input files.
-- Automatic conversion of input data into a standardized JSON format.
+- Load parcel and location data from JSON, CSV, and XLSX files.
+- Sort parcels using Merge Sort and Quick Sort.
+- Select parcels using the 0/1 Knapsack algorithm.
+- Find shortest paths using Dijkstra's algorithm.
+- Generate a delivery route using the Nearest Neighbour algorithm.
+- Compare algorithm performance using graphs.
+- Use the project through either a command-line interface or a web interface.
 
 ## Technologies Used
 
 - Python
-- JSON and CSV
-- OpenPyXL
+- Streamlit
+- NumPy (if used in the implementation)
 - Matplotlib
-- Python unittest
+- OpenPyXL
+- JSON, CSV, and Excel
 
 ## Project Structure
 
@@ -58,44 +61,42 @@ Mini-Courier-Planner/
 Clone the repository:
 
 ```bash
-git clone https://github.com/anupam311/Mini-Courier-Planner.git
+git clone <YOUR-GITHUB-REPOSITORY-URL>
 cd Mini-Courier-Planner
 ```
 
 Install dependencies:
 
 ```bash
-python -m pip install -r requirements.txt
+pip install -r requirements.txt
 ```
 
-## Running the Application
-
-Run using the default JSON datasets:
+## Run the Command-Line Application
 
 ```bash
 python main.py
 ```
 
-### Using CSV Files
+## Run the Web Application
 
 ```bash
-python main.py --parcels data/input/parcels.csv --locations data/input/roads.csv --capacity 15 --hub HUB
+python -m streamlit run app.py
 ```
 
-### Using Excel Files
+The application will open in your browser.
 
-```bash
-python main.py --parcels data/input/parcels.xlsx --locations data/input/roads.xlsx --capacity 15 --hub HUB
-```
+## Algorithms Used
 
-The application converts the supplied input files into standardized JSON files in `data/processed/` before executing the planning algorithms.
+1. Merge Sort – Sorts parcels according to priority, value, and ID.
+2. Quick Sort – Provides another sorting implementation for comparison.
+3. 0/1 Knapsack – Selects parcels within the vehicle's weight capacity.
+4. Dijkstra's Algorithm – Calculates shortest paths between locations.
+5. Nearest Neighbour – Generates a delivery route.
 
-## Input Data Format
+## Performance Analysis
 
-### Parcel Data
+The project includes performance testing for sorting, Knapsack, Dijkstra's algorithm, and TSP route construction. The generated graphs and CSV results are stored in the `results/` directory.
 
-Required fields:
+## Conclusion
 
-| Field | Description |
-|---|---|
-| id | Unique
+Mini-Courier Planner demonstrates the use of fundamental Data Structures and Algorithms in a practical parcel delivery planning problem. It provides both command-line and web-based access to the implemented algorithms.
