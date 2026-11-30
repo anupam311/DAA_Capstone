@@ -1,0 +1,5 @@
+﻿from,to,distance
+HUB,A,5
+HUB,B,8
+A,B,3
+B,C,4

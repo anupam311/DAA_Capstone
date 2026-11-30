@@ -1,0 +1,5 @@
+﻿id,priority,value,weight,destination
+P201,5,900,8,A
+P202,3,400,4,B
+P203,4,700,6,C
+P204,2,300,3,A
